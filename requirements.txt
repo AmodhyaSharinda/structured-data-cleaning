@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+shap
+lime
+pypdf
+groq
+openpyxl
+scipy
+tabula-py
+kafka-python

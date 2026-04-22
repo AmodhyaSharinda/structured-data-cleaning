@@ -1,0 +1,50 @@
+structured-data-cleaning/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   │
+│   │   ├── core/
+│   │   │   ├── config.py
+│   │   │   ├── session_store.py
+│   │   │
+│   │   ├── api/
+│   │   │   ├── routes/
+│   │   │   │   ├── upload.py
+│   │   │   │   ├── rules.py
+│   │   │   │   ├── processing.py
+│   │   │   │   ├── fixes.py
+│   │   │   │   ├── kafka.py
+│   │   │
+│   │   ├── services/
+│   │   │   ├── rule_extraction_service.py
+│   │   │   ├── issue_detection_service.py
+│   │   │   ├── quality_service.py
+│   │   │   ├── model_service.py
+│   │   │   ├── fix_service.py
+│   │   │   ├── xai_service.py
+│   │   │   ├── dependency_service.py
+│   │   │
+│   │   ├── ml/
+│   │   │   ├── training.py
+│   │   │   ├── prediction.py
+│   │   │
+│   │   ├── kafka/
+│   │   │   ├── producer.py
+│   │   │   ├── consumer.py
+│   │   │
+│   │   ├── schemas/
+│   │   │   ├── upload_schema.py
+│   │   │   ├── processing_schema.py
+│   │   │   ├── fix_schema.py
+│   │   │
+│   │   ├── utils/
+│   │   │   ├── file_utils.py
+│   │   │   ├── pdf_utils.py
+│   │   │   ├── dtype_utils.py
+│   │
+│   ├── consumed_batches/
+│   ├── .env
+│   ├── requirements.txt
+│
+└── frontend/   (React later)
